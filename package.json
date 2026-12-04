@@ -23,7 +23,7 @@
     "preact": "10.29.8"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
+    "@axe-core/playwright": "4.14.0",
     "@playwright/test": "1.63.0",
     "@types/hast": "3.0.5",
     "@types/mdast": "4.0.4",
